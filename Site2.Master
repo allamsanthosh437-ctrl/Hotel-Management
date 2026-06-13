@@ -1,0 +1,33 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site2.master.cs" Inherits="Hotel_management.Site2" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+     <header style="background-color:red;color:black;padding:30px;">
+    <a href="userregisation.aspx"  >User Regisation</a>
+
+     <a href="WebForm5.aspx">Regisation Details</a>
+
+     <a href="webForm6.aspx">hotel regisation</a>
+
+     <a href="webForm7.aspx">Hotel Regisation Details</a>
+</header>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                 
+            </asp:ContentPlaceHolder>
+        </div>
+       
+    </form>
+<div style="background-color:black;color:white;padding:10px;">
+    <p>© naresh it project</p>
+</div>
+</body>
+</html>
